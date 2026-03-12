@@ -1,13 +1,13 @@
 
-| Nombre medida 1      | 						  |
+| Medida 1 | Lenguajes de programación soportados |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | Identificar y evaluar la compatibilidad de la herramienta de análisis estático, determinando cuántos lenguajes de programación soporta. |
+| Método de aplicación | Revisar y consultar las especificaciones técnicas o documentación oficial de cada herramienta para identificar los lenguajes de programación compatibles. |
+| Medición fórmula     | $X = \sum_{i=1}^{n} l_i$ donde $l_i = 1$ por cada lenguaje de programación soportado por la herramienta. |
+| Interpretación       | Un mayor número indica una mayor versatilidad y soporte multipropósito de la herramienta. No obstante, aunque un volumen alto es positivo, para la elección final de la herramienta es condición necesaria que dentro de ese número se encuentre soportado el lenguaje específico de Java. |
+| Tipo escala          | Absoluta, ya que se realiza un conteo directo de elementos. |
+| Tipo medida          | Métrica de producto estática, ya que hace referencia a una característica propia del software. |
+| Fuente de medición   | Documentación oficial de las herramientas software de análisis de código donde se encuentra el listado de lenguajes de programación soportados. |
 
 
 
