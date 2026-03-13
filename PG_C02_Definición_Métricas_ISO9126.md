@@ -55,15 +55,15 @@
 | Fuente de medición   |Interfaz de resultados de la herramienta seleccionada y su documentación oficial.                          |
 
 
-| Nombre medida 6      | 						  |
+| Nombre medida 6      |Nivel de Flexibilidad en Reglas de Calidad 						  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            |Evaluar si la herramienta permite activar, desactivar o modificar los criterios que disparan una alerta de calidad.                          |
+| Método de aplicación |Exploración del menú de configuración para verificar si el usuario puede editar los parámetros.                          |
+| Medición fórmula     |Medida cualitativa mediante escala ordinal:<br>0: No permite cambios.<br>1: Permite activar/desactivar reglas predefinidas.<br>2: Permite modificar parámetros de reglas existentes.<br>3: Permite crear reglas personalizadas.                          |
+| Interpretación       |Un valor de 2 o 3 indica que la herramienta es apta para procesos de ingeniería avanzada donde se requieren estándares específicos de la empresa.                          |
+| Tipo escala          |Ordinal, los valores representan un orden de mayor a menor flexibilidad.                         |
+| Tipo medida          |Directa.                          |
+| Fuente de medición   |Menú de ajustes de la herramienta y documentación sobre personalización de perfiles de calidad.                          |
 
 | Nombre medida 7     | 						  |
 |----------------------|--------------------------|
