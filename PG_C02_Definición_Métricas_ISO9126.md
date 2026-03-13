@@ -44,15 +44,15 @@
 | Fuente de medición   |Documentación de la herramienta evaluada y resultados del análisis del repositorio en GitHub.                          |
 
 
-| Nombre medida 5      | 						  |
+| Nombre medida 5      |Índice de Cobertura de Características de Calidad 						  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            |Evaluar el alcance de la herramienta en términos de los atributos de calidad del software que es capaz de analizar.                          |
+| Método de aplicación |Revisión de las issues que la herramienta organiza en su interfaz tras analizar el repositorio poolobject.                          |
+| Medición fórmula     |$X = \text{Número de características de calidad distintas identificadas en el informe}$                          |
+| Interpretación       |Un valor más alto indica una herramienta de análisis más integral, alineada con modelos de calidad estándar.                          |
+| Tipo escala          |Absoluta.                          |
+| Tipo medida          |Directa.                          |
+| Fuente de medición   |Interfaz de resultados de la herramienta seleccionada y su documentación oficial.                          |
 
 
 | Nombre medida 6      | 						  |
