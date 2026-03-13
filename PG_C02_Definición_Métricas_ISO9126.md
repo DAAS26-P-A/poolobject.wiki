@@ -33,15 +33,15 @@
 | Fuente de medición   |                          |
 
 
-| Nombre medida 4      | 						  |
+| Nombre medida 4      |Capacidad de Análisis de Métricas 						  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            |Amplitud de Análisis de Métricas de Código                          |
+| Método de aplicación |Determinar la capacidad técnica de la herramienta para extraer diferentes indicadores de calidad y cantidad del código fuente.                          |
+| Medición fórmula     |Inspección de la documentación técnica y del panel de control de la herramienta.                          |
+| Interpretación       |$X = \sum \text{métricas detectadas (LOC, Bugs, Smells, Coverage, Duplications...)}$                          |
+| Tipo escala          |Absoluta, se trata de un conteo de elementos. individuales                          |
+| Tipo medida          |Directa, se cuenta el número de métricas disponibles sin depender de otras variables externas.                          |
+| Fuente de medición   |Documentación de la herramienta evaluada y resultados del análisis del repositorio en GitHub.                          |
 
 
 | Nombre medida 5      | 						  |
