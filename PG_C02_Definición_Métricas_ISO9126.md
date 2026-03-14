@@ -11,15 +11,15 @@
 
 
 
-| Nombre medida 2      | 						  |
-|----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Medida 2 | Integración con repositorios de gestión de proyectos|
+|----------------------|-----------------------------------------|
+| Propósito            | Identificar la capacidad de la herramienta de análisis estático para integrarse y automatizar la revisión de código directamente desde los repositorios de control de versiones. |
+| Método de aplicación | Revisar las especificaciones técnicas o documentación oficial de cada herramienta para contabilizar las plataformas de repositorios con las que ofrece integración nativa. |
+| Medición fórmula     | $X = \sum_{i=1}^{n} r_i$ donde $r_i = 1$ por cada plataforma de repositorio soportada por la herramienta. |
+| Interpretación       | Un mayor número refleja una mayor facilidad para adaptarse a distintos flujos de trabajo y ecosistemas de diferentes equipos. No obstante, para la elección final es condición necesaria que la herramienta soporte la integración con GitHub, ya que la práctica exige evaluar un código disponible en dicha plataforma. |
+| Tipo escala          | Absoluta, ya que se realiza un conteo directo de elementos (el número de plataformas soportadas). |
+| Tipo medida          | Métrica de producto estática, ya que hace referencia a una característica propia del software. |
+| Fuente de medición   | Documentación oficial o sección de características de las herramientas software de análisis de código donde se detallen las integraciones soportadas. |
 
 
 | Nombre medida 3      | 						  |
