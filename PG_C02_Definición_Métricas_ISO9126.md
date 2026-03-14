@@ -11,8 +11,8 @@
 
 
 
-| Medida 2 | Integración con repositorios de gestión de proyectos|
-|----------------------|-----------------------------------------|
+| Medida 2 | Integración con repositorios de gestión de proyectos |
+|----------------------|------------------------------------------|
 | Propósito            | Identificar la capacidad de la herramienta de análisis estático para integrarse y automatizar la revisión de código directamente desde los repositorios de control de versiones. |
 | Método de aplicación | Revisar las especificaciones técnicas o documentación oficial de cada herramienta para contabilizar las plataformas de repositorios con las que ofrece integración nativa. |
 | Medición fórmula     | $X = \sum_{i=1}^{n} r_i$ donde $r_i = 1$ por cada plataforma de repositorio soportada por la herramienta. |
@@ -22,15 +22,15 @@
 | Fuente de medición   | Documentación oficial o sección de características de las herramientas software de análisis de código donde se detallen las integraciones soportadas. |
 
 
-| Nombre medida 3      | 						  |
-|----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Nombre medida 3      | Tipo de despliegue (Independiente o Cloud) |
+|----------------------|--------------------------------------------|
+| Propósito            | Identificar y evaluar el modelo de distribución de la herramienta de análisis estático, determinando si requiere instalación local o si se consume directamente como servicio en la nube. |
+| Método de aplicación | Revisar y consultar las especificaciones técnicas o la documentación oficial de cada herramienta para clasificar las opciones de alojamiento e instalación que ofrece. |
+| Medición fórmula     | Asignación categórica: $X \in \{\text{Independiente}, \text{Cloud}, \text{Ambas}\}$ dependiendo de los modos de distribución soportados por la herramienta. |
+| Interpretación       | El valor obtenido orienta sobre los requisitos de infraestructura. Una herramienta "Cloud" facilita la puesta en marcha rápida sin mantenimiento de servidores, mientras que una herramienta "Independiente" garantiza un control absoluto sobre la privacidad del código fuente (ideal para proyectos altamente confidenciales). |
+| Tipo escala          | Nominal, ya que se trata de clasificar la herramienta mediante etiquetas o categorías donde el orden matemático no es significativo. |
+| Tipo medida          | Métrica de producto estática, ya que hace referencia a una característica propia de la arquitectura del software. |
+| Fuente de medición   | Documentación oficial de las herramientas software de análisis de código, típicamente ubicada en las secciones de instalación, arquitectura o descripción de planes y servicios. |
 
 
 | Nombre medida 4      |Capacidad de Análisis de Métricas 						  |
