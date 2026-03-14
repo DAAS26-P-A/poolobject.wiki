@@ -85,3 +85,12 @@
 | Tipo medida          |x= int Es un número entero.                           |
 | Fuente de medición   |Interfaz de resultados y panel de control de la herramienta de análisis.                          |
 
+| Nombre medida 9     | Analiza la deuda técnica
+|----------------------|--------------------------|
+| Propósito            |Comprobar si la herramienta identifica y calcula la métrica específica de la deuda técnica en el código fuente                          |
+| Método de aplicación |Revisar las especificaciones técnicas o los resultados del análisis del repositorio para identificar si la métrica de deuda técnica está implementada                          |
+| Medición fórmula     |si es 1 es decir true entonces analiza la deuda tecnica por el contrario si es 0 es decir false, no se analiza.                           |
+| Interpretación       |El valor ideal es 1. Indica que la herramienta proporciona información valiosa sobre el esfuerzo necesario para corregir los defectos de calidad en el software                          |
+| Tipo escala          |Nominal puede ser o si(true) o no (false).                          |
+| Tipo medida          |Boolean true o false 1 o 0, si o no.                          |
+| Fuente de medición   |Documentación oficial de las herramientas o resultados extraídos en el panel principal.                          |
