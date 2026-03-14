@@ -65,12 +65,12 @@
 | Tipo medida          |Directa.                          |
 | Fuente de medición   |Menú de ajustes de la herramienta y documentación sobre personalización de perfiles de calidad.                          |
 
-| Nombre medida 7     | 						  |
+| Nombre medida 7     | Exportación de Resultados						  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            |Evaluar la capacidad de la herramienta para exportar datos, determinando a cuántos formatos distintos se pueden descargar los resultados.                        |
+| Método de aplicación |Revisar y consultar las especificaciones técnicas o la interfaz de la herramienta para identificar las opciones de exportación disponibles.                          |
+| Medición fórmula     |X=por∑ i=1 n ​ fi donde fi es 1 cada formato de exportación de resultados soportado por la herramienta.                    |
+| Interpretación       |Un mayor número indica una mayor facilidad para integrar los resultados de calidad en otros sistemas o generar informes documentales.                          |
+| Tipo escala          |Absoluta, ya que se realiza un conteo directo de elementos.                          |
+| Tipo medida          |X = INT UN NUMERO ENTERO.                           |
+| Fuente de medición   |Documentación oficial de las herramientas o menú de reportes de la propia aplicación de análisis.                         |
