@@ -73,4 +73,15 @@
 | Interpretación       |Un mayor número indica una mayor facilidad para integrar los resultados de calidad en otros sistemas o generar informes documentales.                          |
 | Tipo escala          |Absoluta, ya que se realiza un conteo directo de elementos.                          |
 | Tipo medida          |X = INT UN NUMERO ENTERO.                           |
-| Fuente de medición   |Documentación oficial de las herramientas o menú de reportes de la propia aplicación de análisis.                         |
+| Fuente de medición   |Documentación oficial de las herramientas o menú de reportes de la propia aplicación de análisis.    
+
+| Nombre medida 8     | Número de indicadores gráficos
+|----------------------|--------------------------|
+| Propósito            |Identificar y cuantificar la variedad de representaciones visuales que ofrece la herramienta para el control de la calidad.                          |
+| Método de aplicación |Contar el número de indicadores gráficos distintos disponibles en el panel de control tras realizar un análisis.                          |
+| Medición fórmula     |X= número de indicadores gráficos diferentes presentes                         |
+| Interpretación       |Un mayor número indica que la herramienta facilita una mejor monitorización visual del estado del proyecto y de las métricas de código                          |
+| Tipo escala          |Absoluta, ya que se realiza un conteo directo de elementos.                          |
+| Tipo medida          |x= int Es un número entero.                           |
+| Fuente de medición   |Interfaz de resultados y panel de control de la herramienta de análisis.                          |
+
