@@ -104,3 +104,13 @@
 | Tipo escala          |Nominal, basada en la presencia o ausencia de la funcionalidad.                          |
 | Tipo medida          |Boolean true o false 1 o 0, si o no.                          |
 | Fuente de medición   |Panel de gestión de incidencias (Issues) de la herramienta y manual de usuario sobre gestión de flujo de trabajo.                          |
+
+| Nombre medida 11     | Tipo de Licencia de la Aplicación
+|----------------------|--------------------------|
+| Propósito            |Identificar el modelo legal y económico de la herramienta para determinar costes asociados y restricciones de uso o modificación del software.                          |
+| Método de aplicación |Consultar la sección legal, de precios o el repositorio de la herramienta para clasificar su esquema de licenciamiento.                          |
+| Medición fórmula     |Clasificación según el modelo: Open Source, De pago o Mixta.                           |
+| Interpretación       |Determina la viabilidad económica del proyecto. Las licencias "Open Source" permiten mayor transparencia y ahorro, mientras que las "de pago" suelen ofrecer soporte técnico garantizado y funciones avanzadas.                          |
+| Tipo escala          |Nominal, ya que clasifica la herramienta en categorías legales y comerciales sin un orden numérico intrínseco.                          |
+| Tipo medida          |Categórica, atendiendo al tipo de licencia                          |
+| Fuente de medición   |Documentación oficial, sección de "Pricing" (precios) o archivo de licencia (LICENSE) en el repositorio oficial de la herramienta.                          |
