@@ -94,3 +94,13 @@
 | Tipo escala          |Nominal puede ser o si(true) o no (false).                          |
 | Tipo medida          |Boolean true o false 1 o 0, si o no.                          |
 | Fuente de medición   |Documentación oficial de las herramientas o resultados extraídos en el panel principal.                          |
+
+| Nombre medida 10     | Gestión de revisiones manuales y falsos positivos
+|----------------------|--------------------------|
+| Propósito            |Evaluar si la herramienta permite la intervención humana para validar hallazgos, marcar falsos positivos o cambiar el estado de las incidencias detectadas.                          |
+| Método de aplicación |Exploración de la interfaz de resultados y la documentación para verificar la existencia de opciones de flujo de trabajo (workflow) sobre las incidencias.                          |
+| Medición fórmula     |Si es 1 (true) indica falsos positivos y sino, es 0 (false).                           |
+| Interpretación       |El valor 1 es esencial para evitar que el ruido de alertas irrelevantes afecte a la productividad del equipo y para refinar la precisión del análisis con el tiempo.                          |
+| Tipo escala          |Nominal, basada en la presencia o ausencia de la funcionalidad.                          |
+| Tipo medida          |Boolean true o false 1 o 0, si o no.                          |
+| Fuente de medición   |Panel de gestión de incidencias (Issues) de la herramienta y manual de usuario sobre gestión de flujo de trabajo.                          |
