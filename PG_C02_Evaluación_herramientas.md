@@ -1,4 +1,4 @@
-|                                                      | Codacy | Codescene | Code Climate | [SonarQube](https://goo.su/eK7ZIb) |
+|                                                      | [Codacy](https://goo.su/6jBp3) | Codescene | Code Climate | [SonarQube](https://goo.su/eK7ZIb) |
 |------------------------------------------------------|--------|-----------|--------------|-----------|
 | Lenguajes de programación soportados	               | 45     | 	    | 10	   | 42	       | 
 | Integración con repositorios de gestión de proyectos | 3      | 	    | 3            | 5	       | 
