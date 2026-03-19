@@ -1,16 +1,16 @@
 |                            | Codacy | Codescene | Code Climate | SonarQube |
 |----------------------------|--------|----------|--------------|-----------|
-| Lenguajes de programación soportados	         |45       | 	     |		        |42	        | 
-| Integración con repositorios de gestión de proyectos	         |3        | 	     |		        |5	        | 
-| Tipo de despliegue (Independiente o Cloud)	         |Cloud        | 	     |		        |Ambas	        | 
-| Capacidad de Análisis de Métricas	         |5        | 	     |		        |5	        | 
-| Índice de Cobertura de Características de Calidad	         |6        | 	     |		        |5	        | 
-| Nivel de Flexibilidad en Reglas de Calidad	         |3        | 	     |		        |3	        | 
-| Exportación de Resultados	         |5        | 	     |		        |4	        |
-| Número de indicadores gráficos	         |6        | 	     |		        |4	        |
-| Analiza la deuda técnica	         |1 (TRUE)        | 	     |		        |1 (TRUE)	        | 
-| Gestión de revisiones manuales y falsos positivos	         |1 (TRUE)        | 	     |		        |1 (TRUE)	        |
-| Tipo de Licencia de la Aplicación	         |Mixta        | 	     |		        |Mixta	        |
+| Lenguajes de programación soportados	         |45       | 	     |	10	        |42	        | 
+| Integración con repositorios de gestión de proyectos	         |3        | 	     |	3	        |5	        | 
+| Tipo de despliegue (Independiente o Cloud)	         |Cloud        | 	     |	Ambas	        |Ambas	        | 
+| Capacidad de Análisis de Métricas	         |5        | 	     |	5	        |5	        | 
+| Índice de Cobertura de Características de Calidad	         |6        | 	     |	3	        |5	        | 
+| Nivel de Flexibilidad en Reglas de Calidad	         |3        | 	     |		3        |3	        | 
+| Exportación de Resultados	         |5        | 	     |	2	        |4	        |
+| Número de indicadores gráficos	         |6        | 	     |	4	        |4	        |
+| Analiza la deuda técnica	         |1 (TRUE)        | 	     |	1(TRUE)	        |1 (TRUE)	        | 
+| Gestión de revisiones manuales y falsos positivos	         |1 (TRUE)        | 	     |	1(TRUE)	        |1 (TRUE)	        |
+| Tipo de Licencia de la Aplicación	         |Mixta        | 	     |	Mixta	        |Mixta	        |
 
 
 ** Añadir en la cabecera un enlace a un vídeo generado por el grupo de estudiantes donde se expliquen los valores de las medidas. En el vídeo deberían participar todos los integrantes del grupo. 
