@@ -37,8 +37,8 @@
 |----------------------|--------------------------|
 | Propósito            |Amplitud de Análisis de Métricas de Código                          |
 | Método de aplicación |Determinar la capacidad técnica de la herramienta para extraer diferentes indicadores de calidad y cantidad del código fuente.                          |
-| Medición fórmula     |Inspección de la documentación técnica y del panel de control de la herramienta.                          |
-| Interpretación       |$X = \sum \text{métricas detectadas (LOC, Bugs, Smells, Coverage, Duplications...)}$                          |
+| Medición fórmula     |$X = \sum \text{métricas detectadas (LOC, Bugs, Smells, Coverage, Duplications...)}$                          |
+| Interpretación       |Inspección de la documentación técnica y del panel de control de la herramienta.                          |
 | Tipo escala          |Absoluta, se trata de un conteo de elementos individuales.                          |
 | Tipo medida          |Directa, se cuenta el número de métricas disponibles sin depender de otras variables externas.                          |
 | Fuente de medición   |Documentación de la herramienta evaluada y resultados del análisis del repositorio en GitHub.                          |
