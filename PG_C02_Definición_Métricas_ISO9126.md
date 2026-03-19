@@ -91,7 +91,7 @@
 |----------------------|--------------------------|
 | Propósito            | Comprobar si la herramienta identifica y calcula la métrica específica de la deuda técnica en el código fuente. |
 | Método de aplicación | Revisar las especificaciones técnicas o los resultados del análisis del repositorio para identificar si la métrica de deuda técnica está implementada. |
-| Medición fórmula     | $X = \begin{cases} 1 & \text{si la métrica está implementada} \\ 0 & \text{en caso contrario} \end{cases}$. |
+| Medición fórmula     | $X = 1$ (si está implementada), $X = 0$ (si no está implementada). |
 | Interpretación       | El valor ideal es 1. Indica que la herramienta proporciona información valiosa sobre el esfuerzo necesario para corregir los defectos de calidad en el software. |
 | Tipo escala          | Nominal puede ser o si(true) o no (false). |
 | Tipo medida          | Booleano. |
@@ -102,7 +102,7 @@
 |----------------------|---------------------------------------------------|
 | Propósito            | Evaluar si la herramienta permite la intervención humana para validar hallazgos, marcar falsos positivos o cambiar el estado de las incidencias detectadas. |
 | Método de aplicación | Exploración de la interfaz de resultados y la documentación para verificar la existencia de opciones de flujo de trabajo (workflow) sobre las incidencias. |
-| Medición fórmula     | $X = \begin{cases} 1 & \text{si permite la gestión de estados y falsos positivos} \\ 0 & \text{en caso contrario} \end{cases}$. |
+| Medición fórmula     | $X = 1$ (si permite gestión de estados), $X = 0$ (si no permite). |
 | Interpretación       | El valor 1 es esencial para evitar que el ruido de alertas irrelevantes afecte a la productividad del equipo y para refinar la precisión del análisis con el tiempo. |
 | Tipo escala          | Nominal, basada en la presencia o ausencia de la funcionalidad. |
 | Tipo medida          | Booleano. |
