@@ -1,4 +1,4 @@
-|                                                      | [Codacy](https://goo.su/6jBp3) | Codescene | [Code Climate](https://docs.google.com/videos/d/11A_QQgLrKDTznja5lg8dLNoNA1VWUj_X0t6BBu-9Vog/edit?usp=sharing) | [SonarQube](https://goo.su/eK7ZIb) |
+|                                                      | [Codacy](https://goo.su/6jBp3) | [Codescene](https://drive.google.com/file/d/162oyDzNNw4UR-d0Q7gBovFTxIGmuRfhs/view?usp=drive_link) | [Code Climate](https://docs.google.com/videos/d/11A_QQgLrKDTznja5lg8dLNoNA1VWUj_X0t6BBu-9Vog/edit?usp=sharing) | [SonarQube](https://goo.su/eK7ZIb) |
 |------------------------------------------------------|--------|-----------|--------------|-----------|
 | Lenguajes de programación soportados	               | 45     | 32	    | 10	   | 42	       | 
 | Integración con repositorios de gestión de proyectos | 3      | 4	    | 3            | 5	       | 
