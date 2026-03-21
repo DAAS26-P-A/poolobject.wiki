@@ -15,6 +15,11 @@ En el ámbito operativo, SonarQube garantiza una gestión eficiente del código 
 
 
 ## Conclusiones Code Climate
+Code Climate se consolida como una solución de análisis estático altamente enfocada en la evolución y mantenibilidad del código, soportando de forma nativa 10 lenguajes de programación y ofreciendo integración fluida con 3 plataformas clave de gestión de proyectos. Su arquitectura permite una gran adaptabilidad operativa al ofrecer despliegues tanto en la nube ,como de forma independiente en servidores locales, garantizando así el control sobre la privacidad del código fuente según las exigencias de seguridad de cada organización.
+
+La herramienta destaca por su enfoque pragmático y visual, evaluando 5 métricas clave de código y abarcando características de calidad fundamentales como la mantenibilidad, fiabilidad y seguridad . Esto permite a los equipos modificar y ajustar reglas de calidad de manera granular a través de un archivo de configuración propio. Además, facilita una rápida comprensión del estado del proyecto mediante 4 potentes indicadores gráficos y cuenta con opciones de exportación de resultados para la generación de informes documentales.
+
+En el ámbito operativo, Code Climate proporciona una ventaja significativa al identificar y cuantificar explícitamente la deuda técnica mediante tiempos estimados de resolución, facilitando la planificación del esfuerzo. Asimismo, permite una eficaz gestión de revisiones manuales y falsos positivos, lo cual es esencial para refinar la precisión del análisis y evitar el ruido en las alertas del equipo de desarrollo. Con un modelo de licencia mixta, se establece como una plataforma accesible, integral y excelente para asegurar la calidad continua en proyectos de software.
 
 
 
