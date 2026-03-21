@@ -6,7 +6,12 @@ La herramienta sobresale por su profundidad técnica, alcanzando niveles máximo
 En el ámbito operativo, SonarQube garantiza una gestión eficiente del código al identificar la deuda técnica y permitir la administración manual de falsos positivos lo cual es fundamental para refinar la precisión del análisis y reducir el ruido en las alertas. Con un modelo de licencia mixta, se establece como una plataforma integral y escalable para asegurar la mantenibilidad y seguridad del software a largo plazo.
 
 
-## Conclusiones Codebeat
+## Conclusiones CodeScene
+CodeScene se consolida como una solución de análisis estático innovadora por su enfoque en la evolución y el comportamiento del código, destacando por su versatilidad al soportar 32 lenguajes de programación y ofrecer integración con 4 plataformas principales de gestión de proyectos. Su arquitectura permite una total adaptabilidad operativa al ofrecer despliegues tanto en la nube como de forma independiente en servidores locales, garantizando el control sobre la infraestructura y la privacidad del código fuente según las necesidades y exigencias de seguridad de cada organización.
+
+La herramienta sobresale por su profundidad técnica y perspectiva única, evaluando 4 métricas clave centradas en el histórico de cambios y alcanzando un índice de cobertura de 6 características de calidad fundamentales. Gracias a su nivel de flexibilidad 2, permite a los equipos modificar y ajustar los parámetros de las reglas de calidad existentes para adaptarse a sus propios estándares. Además, facilita una excelente monitorización visual del proyecto mediante 5 potentes indicadores gráficos —como sus característicos mapas interactivos de hotspots— y cuenta con 3 formatos de exportación de resultados para la generación de informes documentales e integraciones.
+
+En el ámbito operativo, CodeScene proporciona una ventaja estratégica al identificar y cuantificar la deuda técnica, cruzando estos datos con el historial de versiones para priorizar el esfuerzo donde hay mayor impacto. Asimismo, permite una eficaz gestión de revisiones manuales y falsos positivos, lo cual es esencial para refinar la precisión del análisis y evitar el ruido en las alertas del equipo. Con un modelo de licencia mixta, se establece como una plataforma altamente visual, integral y fundamental para asegurar la mantenibilidad del software basándose en cómo los desarrolladores interactúan realmente con el código.
 
 
 
