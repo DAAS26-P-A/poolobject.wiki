@@ -2,7 +2,7 @@
 |------------------------------------------------------|--------|-----------|--------------|-----------|
 | Lenguajes de programación soportados	               | 45     | 32	    | 10	   | 42	       | 
 | Integración con repositorios de gestión de proyectos | 3      | 4	    | 3            | 5	       | 
-| Tipo de despliegue (Independiente o Cloud)	       | Cloud  | Ambas	    | Ambas        | Ambas     | 
+| Tipo de despliegue (Independiente o Cloud)	       | Ambas  | Ambas	    | Ambas        | Ambas     | 
 | Capacidad de Análisis de Métricas	               | 5      | 4	    | 5	           | 5	       | 
 | Índice de Cobertura de Características de Calidad    | 6      | 6	    | 3	           | 5	       | 
 | Nivel de Flexibilidad en Reglas de Calidad	       | 3      | 2	    | 3            | 3	       | 
