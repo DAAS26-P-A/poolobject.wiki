@@ -16,6 +16,11 @@ En el ámbito operativo, CodeScene proporciona una ventaja estratégica al ident
 
 
 ## Conclusiones Codacy
+Codacy se posiciona como una de las soluciones de análisis estático más ágiles y preventivas del mercado actual. Su versatilidad es notable, ya que soporta más de 40 lenguajes y se integra sin fricciones con el ecosistema de GitHub, GitLab o Bitbucket. Lo que realmente aporta valor a nivel estratégico es su arquitectura flexible: permite trabajar tanto en la nube como en servidores propios, algo fundamental para las organizaciones que no pueden comprometer la privacidad de su código fuente o que deben cumplir con normativas de seguridad muy estrictas.
+
+A diferencia de otras herramientas, Codacy logra un equilibrio real entre la profundidad técnica y la facilidad de uso. Evalúa métricas clave como la complejidad ciclomática y la duplicación, traduciéndolas en una calificación de "Grade" (de la A a la F) que permite a cualquier responsable entender el estado del software en segundos. Además, gracias a la flexibilidad de sus Security Policies, los equipos no solo heredan estándares, sino que pueden crear sus propias reglas. Destaca también su capacidad visual: sus paneles interactivos muestran desde la evolución de la calidad hasta riesgos específicos de IA o la salud de las ramas principales, facilitando un control total sobre el ciclo de vida del desarrollo.
+
+En el día a día operativo, la herramienta supone una ventaja competitiva real al automatizar la detección de vulnerabilidades, como fallos en el CI/CD o librerías inseguras. No se limita a señalar el problema, sino que ofrece guías de remediación claras y estima el tiempo necesario para resolverlo. Al permitir una gestión eficiente de los falsos positivos y establecer Quality Gates en las pull requests, Codacy actúa como un filtro crítico que detiene el código defectuoso antes de que llegue a producción. En definitiva, bajo un modelo de licencia mixta, se establece como una plataforma escalable y pensada para el desarrollador, garantizando que el software sea mantenible y seguro a largo plazo.
 
 
 
