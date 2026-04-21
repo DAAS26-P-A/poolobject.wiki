@@ -8,137 +8,20 @@ C3: Nombre único (cualificado) de la entidad anómala. Un mismo defecto puede i
 C4: Rango de líneas de código donde aparece e hiperenlace al código fuente de la entidad del repositorio público  
 C5: Conjunto de métricas e intervalos utilizados para su identificación si existen.
 C6: Otras consultas aplicadas para la detección.
-
-### Paquetes con defectos
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
                          
 ### Clases con defectos
 
-
-*Defectos dentro de clases- Medibles*
-
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-
-*Defectos dentro de clases- Complejidad innecesaria*
-
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-
-
-
-*Defectos dentro de clases -  Duplicación*
-
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-
-
-
-*Defectos dentro de clases -  Lógica condicional*
-
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-
-
 *Defectos entre clases - Datos*
 
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-
-
-*Defectos entre clases – Herencia*
-
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-
-
-*Defectos entre clases – Responsabilidad*
-
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-
-
-*Defectos entre clases- Adecuación al cambio*
-
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-
-
-*Defectos entre clases- Biblioteca de clases*
-
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-
-
-
-### Métodos con defectos
-
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+| C1 | C2 | C3 | C4 | C5 | C6 |
+|:---|:---|:---|:---|:---|:---|
+| Data Class | Clase | org.freeplane.core.util.HtmlUtils.IndexPair | [Líneas 52 - 87](https://github.com/freeplane/freeplane/blob/1.13.x/freeplane/src/main/java/org/freeplane/core/util/HtmlUtils.java#L52-L87) | Baja Encapsulación (NOA) evidenciada por la exposición directa de un alto número de atributos públicos (public attributes: many), a pesar de mantener una alta Cohesión interna tanto en el acceso a atributos como en las llamadas a métodos (common attribute access: tight, common method calls: tight). | Análisis de InCode filtrado sobre el subpaquete org.freeplane.core |
+| Data Class | Clase | org.freeplane.core.resources.components.ButtonSelectorPanel.ButtonIcon | [Líneas 47 – 60](https://github.com/freeplane/freeplane/blob/1.13.x/freeplane/src/main/java/org/freeplane/core/resources/components/ButtonSelectorPanel.java#L47-L60) | Baja Encapsulación (NOA) evidenciada por múltiples atributos públicos (public attributes: many) y una Cohesión muy baja, tanto en el acceso a atributos compartidos (common attribute access: weak) como en las llamadas a métodos (common method calls: weak). | Análisis de InCode filtrado sobre el subpaquete org.freeplane.core |
+| Data Class | Clase | org.freeplane.view.swing.map.link.TextPainter | [Líneas 32 – 78](https://github.com/freeplane/freeplane/blob/1.13.x/freeplane/src/main/java/org/freeplane/view/swing/map/link/TextPainter.java#L32-L78) | Baja Encapsulación evidenciada por la exposición de una cantidad significativa de datos a través de múltiples métodos de acceso o getters/setters (accessor methods: several), a pesar de mantener una cohesión interna alta. | Análisis de InCode filtrado sobre el subpaquete org.freeplane.view |
+| Data Class | Clase | org.freeplane.view.swing.map.outline.VisibleOutlineNodes | [Líneas 8 – 116](https://github.com/freeplane/freeplane/blob/1.13.x/freeplane/src/main/java/org/freeplane/view/swing/map/outline/VisibleOutlineNodes.java#L8-L116) | Baja Encapsulación provocada por un exceso de métodos de acceso (accessor methods: many), sumado a una muy baja Cohesión interna (common attribute access: weak, common method calls: weak) y un fuerte Acoplamiento entrante (incoming intensity: strong). | Análisis de InCode filtrado sobre el subpaquete org.freeplane.view. |
+| Data Class | Clase | org.freeplane.view.swing.map.ZoomableLabelUI.LayoutData | [Líneas 81 - 92](https://github.com/freeplane/freeplane/blob/1.13.x/freeplane/src/main/java/org/freeplane/view/swing/map/ZoomableLabelUI.java#L81-L92) | Baja Encapsulación (NOA) evidenciada por la exposición de varios atributos públicos (public attributes: several), combinada con una muy baja Cohesión interna (common attribute access: weak, common method calls: weak). | Análisis de InCode filtrado sobre el subpaquete org.freeplane.view. |
+| Data Class | Clase | org.freeplane.features.presentations.mindmapmode.CollectionChangedEvent | [Líneas 3 – 19](https://github.com/freeplane/freeplane/blob/1.13.x/freeplane/src/main/java/org/freeplane/features/presentations/mindmapmode/CollectionChangedEvent.java#L3-L19) | Baja Encapsulación (NOA) evidenciada por la exposición directa de varios atributos públicos (public attributes: several), a pesar de mantener una alta Cohesión interna (common attribute access: tight, common method calls: tight). | Análisis de InCode filtrado sobre el subpaquete org.freeplane.features. |
+| Data Class | Clase | org.freeplane.features.url.MapVersionInterpreter | [Líneas 25 – 150](https://github.com/freeplane/freeplane/blob/1.13.x/freeplane/src/main/java/org/freeplane/features/url/MapVersionInterpreter.java#L25-L150) | Baja Encapsulación evidenciada por un alto número de atributos públicos (public attributes: many) y varios métodos de acceso (accessor methods: several), combinada con una Cohesión interna muy baja (common attribute access: weak, common method calls: weak) | Análisis de InCode filtrado sobre el subpaquete org.freeplane.features. |
+| Data Class | Clase | org.freeplane.features.map.NodeMoveEvent | [Líneas 3 - 19](https://github.com/freeplane/freeplane/blob/1.13.x/freeplane/src/main/java/org/freeplane/features/map/NodeMoveEvent.java#L3-L19) | Baja Encapsulación (NOA) evidenciada por un alto número de atributos públicos (public attributes: many), combinada en este caso con una Cohesión interna muy baja tanto en el acceso a atributos como en las llamadas a métodos (common attribute access: weak, common method calls: weak) | Análisis de InCode filtrado sobre el subpaquete org.freeplane.features. |
+| Data Class | Clase | org.freeplane.features.map.NodeDeletionEvent | [Líneas 3 – 14](https://github.com/freeplane/freeplane/blob/1.13.x/freeplane/src/main/java/org/freeplane/features/map/NodeDeletionEvent.java#L3-L14) | Baja Encapsulación (NOA) evidenciada por la exposición de varios atributos públicos (public attributes: several), combinada con una Cohesión interna muy baja, tanto en el acceso a atributos compartidos (common attribute access: weak) como en las llamadas a métodos (common method calls: weak). | Análisis de InCode filtrado sobre el subpaquete org.freeplane.features. |
+| Data Class | Clase | org.freeplane.features.edge.AutomaticEdgeColor | [Líneas 5 - 31](https://github.com/freeplane/freeplane/blob/1.13.x/freeplane/src/main/java/org/freeplane/features/edge/AutomaticEdgeColor.java#L5-L31) | Baja Encapsulación (NOA) evidenciada por un alto número de atributos públicos (public attributes: many), combinada con una Cohesión interna muy baja tanto en el acceso a atributos compartidos como en las llamadas a métodos (common attribute access: weak, common method calls: weak). | Análisis de InCode filtrado sobre el subpaquete org.freeplane.features. |
