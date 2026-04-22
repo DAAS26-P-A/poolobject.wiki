@@ -1,5 +1,4 @@
-En este apartado se presentan un conjunto de entidades de código con defectos identificadas. 
-Para la identificación de defectos se utilizan herramientas específicas (InCode y PMD), herramientas de medición y valores umbrales (SourceMeter y RefactorIT) e inspecciones de código manual.
+Para encontrar los fallos, usamos Code Climate para revisar todo nuestro código usando herramientas internas como PMD.Con esta herramienta buscamos algunos fallos que no provocan errores al funcionar, pero que están mal organizadas o son difíciles de entender. Nos fijamos en los números (métricas) para ver si hay algo exagerado, como una función con demasiadas líneas o una clase que solo guarda datos. Después, nos vamos a GitHub para leer esas líneas en persona y confirmar que realmente es un fallo y no una confusión de la herramienta. Así nos aseguramos de limpiar el código y hacer que sea mucho más fácil de mantener en el futuro.
 
 Por cada instancia del defecto identificada se debe crear una fila con la siguiente información:
 C1: Nombre del defecto.
